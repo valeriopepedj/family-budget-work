@@ -1,0 +1,6 @@
+{
+  "appId": "it.familybudget.app",
+  "appName": "Family Budget",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
